@@ -20,8 +20,11 @@ Components:
 -	Led Matrix
   
 The Circuit:
+
 <img width="445" height="319" alt="Pic1" src="https://github.com/user-attachments/assets/82ccc3c6-ed1b-42fc-8a27-e55aa1d6aa92" />
+
 Design:
+
 ![Pic2](https://github.com/user-attachments/assets/19e5ee83-aa18-4c03-a69d-d420dab46234)
 
 1)	Start with a smiley face
@@ -33,26 +36,34 @@ Design:
 ![Pic4](https://github.com/user-attachments/assets/ef78b907-eef1-4548-9764-7c2571745341)
 
 3)	The robot starts welcoming with voice and display
+   
 <img width="575" height="16" alt="Pic5" src="https://github.com/user-attachments/assets/4cec25fd-d8bb-46f0-9060-be5819015f21" />
 
-4)	Ask the user for name and welcome (with voice and display)
+5)	Ask the user for name and welcome (with voice and display)
    
 <img width="575" height="34" alt="Pure6" src="https://github.com/user-attachments/assets/8f7870ee-26d6-4e01-ae96-937e1f5993d4" />
+
 5)	Make sure the user is ready (with voice and display)
 
 <img width="576" height="19" alt="cture7" src="https://github.com/user-attachments/assets/54dccc0d-40a0-4b4b-9c3a-b58481ccc6ca" />
 
 6)	Start asking math questions (with voice and display)
+   
 <img width="576" height="34" alt="cture8" src="https://github.com/user-attachments/assets/386796c2-9ac9-402d-be75-ebf225e8292d" />
 
-7)	If the user answers correctly the robot will encourage the user (with voice and display), robot will make a bigger smile, LEDs will be blinking, and the hands will be moving
+8)	If the user answers correctly the robot will encourage the user (with voice and display), robot will make a bigger smile, LEDs will be blinking, and the hands will be moving
+   
    <img width="576" height="20" alt="Picte9" src="https://github.com/user-attachments/assets/0e443493-b513-410d-b0e2-f4c293c43499" />
+   
 ![Pic4](https://github.com/user-attachments/assets/ee1dad1e-1d4a-4aa9-91ca-5c6ad2556177)
 
-8)	If the user answers incorrectly, the robot will ask the user to try again (with voice and display), and sad face will display
+10)	If the user answers incorrectly, the robot will ask the user to try again (with voice and display), and sad face will display
+    
    <img width="546" height="50" alt="Pictu10" src="https://github.com/user-attachments/assets/9c776c9f-3a7c-40d4-bfa1-1c6e4dc4f07a" />
+   
 ![11](https://github.com/user-attachments/assets/61639a38-cd5c-479c-bae3-ffef05a6f7c5)
-9)	The questions will continue until the user enters q. the robot will display the points of user in screen and voice and cancel the program
+
+12)	The questions will continue until the user enters q. the robot will display the points of user in screen and voice and cancel the program
     
 <img width="479" height="97" alt="Pictu12" src="https://github.com/user-attachments/assets/aa7165eb-e849-4e09-a563-cd8b34eb17ec" />
 
